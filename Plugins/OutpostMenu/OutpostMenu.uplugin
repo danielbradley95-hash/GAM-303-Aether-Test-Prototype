@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "Version": 5,
+  "VersionName": "1.4",
+  "FriendlyName": "Forest Relay Outpost Menu",
+  "Category": "User Interface",
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Name": "OutpostMenu",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "EnhancedInput",
+      "Enabled": true
+    }
+  ]
+}
