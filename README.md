@@ -61,10 +61,6 @@ Due to development time constraints, comprehensive testing of the remaining puzz
 
 Git and GitHub are used to store and manage the prototype source code and project assets. Generated Unreal Engine files are excluded using a `.gitignore` file.
 
-## AI Assistance Acknowledgement
-
-ChatGPT was used to assist with gameplay code generation, debugging, troubleshooting, and documentation. I performed installation, integration, and gameplay testing within Unreal Engine.
-
 ## Educational Purpose
 
 This project was developed as an academic rapid prototype for Southern New Hampshire University and is not intended to represent a finished commercial game.
